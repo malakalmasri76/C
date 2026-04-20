@@ -1,7 +1,7 @@
 
 // 1. الإعدادات والمتغيرات العالمية
 const SHEET_URL =
-    "https://docs.google.com/spreadsheets/d/e/2PACX-1vQLyL8folfxpC5EsPlkv2vWBNROY064cbM3tbJ0bArIfJTWe3Fi1KB0SLMLiE8PLto32lGrT6Gzcr56/pub?output=csv";
+    "https://docs.google.com/spreadsheets/d/e/2PACX-1vS4uKn0mr2Jql05qZNBdGWgJO36r4Y8LP5n7VyEXZESy_68FS0yokeUec6mDbXhi1VuW7rRwvDDpy9Z/pub?gid=0&single=true&output=csv";
 
 let allProducts = [];
 let filteredProducts = [];
